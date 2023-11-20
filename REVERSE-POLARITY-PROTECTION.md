@@ -123,6 +123,10 @@ P-Channel MOSFET-based reverse polarity protection is a reliable and widely used
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/2a905f96-5921-45f5-bda7-2be0752ec07c)
 
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/b2950b29-b6f6-4db5-b852-cbe5dfb2ac91)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/9010287d-5520-4d59-b431-4f7be8d60cbf)
+
 If polarity is reversed, there is no longer a negative voltage difference between gate and source and the diode is now reverse-biased and out of play, so the MOSFET switches off. The Zener diode and resistor are included to limit the gate voltage to safe levels. The gate voltage of a MOSFET often has a much lower limit than the Drain-Source voltage. Choose the values based on the datasheet for the MOSFET you are using. The resistor value should be between around 100Ω and 500Ω to make sure the zener current is high enough to fully bias the Zener.    
 
 The P-channel MOSFET circuit has some advantages over a diode, namely the very low RDS, or Drain-Source Resistance, and therefore the voltage drop that results and the power dissipation that is associated with it. The disadvantages are the increased cost and component count, plus connections, and the current draw from the Zener diode and resistor. If you are using the MOSFET with a supply voltage that is within the gate voltage limit, then you can skip the resistor and Zener, but be careful that the gate voltage is high enough.    
