@@ -50,13 +50,14 @@ When the input voltage is reversed, the diode conducts, causing the fuse to blow
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/1f8daf94-2fa8-4b08-94ed-c16df65936cd)
 
+
 # P-Channel MOSFET-Based Protection  
 
 P-Channel MOSFET-based reverse polarity protection is a popular and efficient method for safeguarding electronic circuits from damage due to incorrect power supply connections. This approach uses a P-Channel MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor) as a switch to control the flow of current based on the polarity of the applied voltage.    
 
 Here's a more detailed explanation of the P-Channel MOSFET-based reverse polarity protection:   
 
-Components and Operation:   
+## Components and Operation   
 
 **P-Channel MOSFET (Enhancement Mode):**    
 
@@ -89,33 +90,33 @@ Current flow from the drain to the source is blocked, preventing damage to the c
 
 ## Advantages
 
--* Low On-Resistance:   
+- * Low On-Resistance:   
 
 P-Channel MOSFETs typically have lower on-resistance compared to diodes, resulting in less voltage drop across the protection circuit.   
 
--* Efficiency:
+- * Efficiency:
 
 This method is more efficient than diode-based solutions because it minimizes power dissipation.      
 
--* Fast Response:   
+- * Fast Response:   
 
 P-Channel MOSFETs can respond quickly to changes in polarity, providing rapid protection.     
 
--* Low Voltage Drop:   
+- * Low Voltage Drop:   
 
 The voltage drop across the MOSFET is generally lower than that of a diode, which is advantageous in applications with tight voltage tolerances.   
 
 ## Considerations
 
--* Gate-Source Voltage Rating:    
+- * Gate-Source Voltage Rating:    
 
 The MOSFET must have a sufficiently high gate-source voltage rating to handle the reverse voltage without damage.    
 
--* Power Dissipation:    
+- * Power Dissipation:    
 
 While P-Channel MOSFETs are efficient, power dissipation should still be considered, especially in high-current applications.   
 
--* Component Selection:    
+- * Component Selection:    
 
 Proper selection of the MOSFET, pull-up resistor, and protection diode is essential based on the specific requirements of the application.
 P-Channel MOSFET-based reverse polarity protection is a reliable and widely used method in various electronic circuits where efficiency and low voltage drop are critical considerations.   
