@@ -1,3 +1,5 @@
+# Introduction
+
 Reverse polarity protection is a crucial feature in electronic circuits, especially in those powered by batteries or external power supplies. It is designed to prevent damage to the circuit or connected components when the power supply is connected with the wrong polarity (i.e., the positive and negative terminals are reversed).   
 
 There are several ways to implement reverse polarity protection in electronic circuits. Here are some common methods:   
@@ -39,6 +41,8 @@ Resettable fuses, also known as polyfuses, can be used to provide reverse polari
 Integrated circuits (ICs) specifically designed for reverse polarity protection are available. These ICs often combine various protection features and are easy to integrate into a circuit.    
 
 The choice of method depends on factors such as the specific requirements of the application, acceptable voltage drop, power dissipation limits, cost considerations, and the desired level of protection. Designers often select the method that best suits the needs of their particular circuit.
+
+----------------
 
 # Diode-Based Protection
 
