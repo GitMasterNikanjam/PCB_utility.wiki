@@ -39,3 +39,83 @@ Resettable fuses, also known as polyfuses, can be used to provide reverse polari
 Integrated circuits (ICs) specifically designed for reverse polarity protection are available. These ICs often combine various protection features and are easy to integrate into a circuit.    
 
 The choice of method depends on factors such as the specific requirements of the application, acceptable voltage drop, power dissipation limits, cost considerations, and the desired level of protection. Designers often select the method that best suits the needs of their particular circuit.
+
+# Diode-Based Protection
+
+A protection diode is a type of semiconductor that allows current to flow through it in one direction only. It is used to protect electronic devices from damage caused by reversed voltage and current, which can occur when you’re working with DIY electronics or any wiring that you might accidentally plug in backward. The simplest installation installs the diode in series with the other components. However, another diode-based protection method is to wire a diode in parallel to your main circuit, causing it to block current when voltage is applied correctly. Instead, the voltage travels through the main load. Once reversed, this diode provides an alternate path for electrons, largely bypassing the main circuit and protecting it from these effects. You can use a “fool’s diode”―also called a protection diode―to safeguard your device. Diodes coded 1N400x are intended for use as a fool’s diode, with peak reverse voltage ratings ranging from 50V (1N4001) to 1000V (1N4007). Schottky diodes offer a much smaller forward voltage drop than standard diodes (typically between 0.15V and 0.46V) and can be used to improve voltage efficiency. However, this tradeoff may or may not be acceptable in your design. Another option is to implement mechanical means, such as non-reversible connectors, to improve efficiency.     
+
+Reverse polarity protection is the easiest to achieve. A simple diode in the path of the incoming power will do. But this needs to have an appropriate current rating. In Figure 6, the 1N4006 has a 1A rated current and PIV (peak reverse voltage) of 800V, so this should suffice for most projects. The diode will cause a constant volt drop of 0.6 to 0.7V, but this should not be a problem. However, if you have a circuit that needs to work at a very low voltage, the 0.6V drop across the series diode could be a problem. In this case, Figure 6 (right-hand side) shows a shunt diode.    
+
+When the input voltage is reversed, the diode conducts, causing the fuse to blow. It does work, but there are some things to be aware of, such as the diode must handle the full current capacity of the supply for the time it takes for the fuse to blow. This will be substantial, and a diode of at least 5A to 10A is needed.    
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/1f8daf94-2fa8-4b08-94ed-c16df65936cd)
+
+# P-Channel MOSFET-Based Protection  
+
+P-Channel MOSFET-based reverse polarity protection is a popular and efficient method for safeguarding electronic circuits from damage due to incorrect power supply connections. This approach uses a P-Channel MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor) as a switch to control the flow of current based on the polarity of the applied voltage.    
+
+Here's a more detailed explanation of the P-Channel MOSFET-based reverse polarity protection:   
+
+Components and Operation:   
+
+**P-Channel MOSFET (Enhancement Mode):**    
+
+The P-Channel MOSFET is selected in enhancement mode, meaning it conducts when a negative voltage is applied to the gate relative to the source. The source is connected to the power supply's positive voltage, and the drain is connected to the load.    
+
+**Pull-Up Resistor:**   
+
+A pull-up resistor is connected between the gate and the positive voltage rail. This ensures that the gate is pulled to the positive voltage when the power supply is connected correctly, turning the MOSFET on.   
+
+**Protection Diode:**   
+
+To protect against voltage spikes, a diode (often a Schottky diode) is connected in parallel with the MOSFET. This diode prevents the voltage across the MOSFET from exceeding its maximum rating during switching.    
+
+**Current Limiting Resistor:**   
+
+In some designs, a current limiting resistor may be added in series with the gate to limit the inrush current during the turn-on process.    
+ 
+**Operation:**   
+
+**Correct Polarity (Normal Operation):**      
+
+When the power supply is connected with the correct polarity, the positive voltage is applied to the source, and the gate is pulled high by the pull-up resistor.     
+The P-Channel MOSFET is in the "on" state, allowing current to flow from the source to the drain, supplying power to the connected circuit.   
+
+**Reverse Polarity:**
+
+If the power supply is connected with reverse polarity, the positive voltage is applied to the drain of the MOSFET instead of the source.
+The gate-source voltage is negative, keeping the P-Channel MOSFET in the "off" state.    
+Current flow from the drain to the source is blocked, preventing damage to the circuit.    
+
+## Advantages
+
+-* Low On-Resistance:   
+
+P-Channel MOSFETs typically have lower on-resistance compared to diodes, resulting in less voltage drop across the protection circuit.   
+
+-* Efficiency:
+
+This method is more efficient than diode-based solutions because it minimizes power dissipation.      
+
+-* Fast Response:   
+
+P-Channel MOSFETs can respond quickly to changes in polarity, providing rapid protection.     
+
+-* Low Voltage Drop:   
+
+The voltage drop across the MOSFET is generally lower than that of a diode, which is advantageous in applications with tight voltage tolerances.   
+
+## Considerations
+
+-* Gate-Source Voltage Rating:    
+
+The MOSFET must have a sufficiently high gate-source voltage rating to handle the reverse voltage without damage.    
+
+-* Power Dissipation:    
+
+While P-Channel MOSFETs are efficient, power dissipation should still be considered, especially in high-current applications.   
+
+-* Component Selection:    
+
+Proper selection of the MOSFET, pull-up resistor, and protection diode is essential based on the specific requirements of the application.
+P-Channel MOSFET-based reverse polarity protection is a reliable and widely used method in various electronic circuits where efficiency and low voltage drop are critical considerations.   
