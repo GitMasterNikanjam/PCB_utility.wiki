@@ -134,3 +134,45 @@ The P-channel MOSFET circuit has some advantages over a diode, namely the very l
 While the threshold voltage is that at which a MOSFET starts to turn on, it is not fully on until quite a bit more than the threshold voltage. There is a graph in the datasheet that shows this, but for many MOSFETS which state a threshold voltage of around 4V, the MOSFET is not fully turned on until around 10V.   
 
 So, this is fine for a 12V circuit, but not a 5V circuit. Below this value, where the MOSFET is not fully on, RDS increases markedly, and power losses increase too. Heat will be far greater and the current capacity reduced.    
+
+# Current Rating
+
+The current-carrying capability of the reverse polarity protection methods depends on the specific components chosen for the circuit. Here's a general overview of the typical current ratings for each method:   
+
+1- **Diode-Based Protection:**   
+
+The current rating of the Schottky diode used in the circuit determines the maximum current capacity. Common Schottky diodes can handle currents ranging from a few milliamps to several tens of amps.   
+
+2- **P-Channel MOSFET-Based Protection:**   
+
+P-Channel MOSFETs come in various current ratings. For lower power applications, MOSFETs with current ratings of a few amperes may be sufficient. In higher power applications, you can find MOSFETs with current ratings ranging from tens to hundreds of amperes.   
+
+3- **Relay-Based Protection:**   
+
+The current rating of the relay dictates the maximum current capacity. Relays are available in a wide range of current ratings, from small signal relays handling milliamps to power relays capable of handling tens or hundreds of amps.  
+
+4- **Crowbar Circuit:**   
+
+The thyristor or other crowbar circuit components must be selected based on the maximum current that the circuit needs to handle. The current rating can vary widely, from a few amperes to several tens of amperes.   
+
+5- **Series P-Channel MOSFET with Zener Diode:**    
+
+Similar to the P-Channel MOSFET method, the current capacity depends on the selected MOSFET. The Zener diode typically has a much lower current-carrying capacity compared to the MOSFET.    
+
+6- **Current Sensor and Comparator:**    
+
+The current sensor and comparator method is often used in conjunction with other protection mechanisms. The current sensor's capacity and the comparator's voltage and current ratings will determine the overall current handling capability.    
+
+7- **Schottky Diode ORing:**    
+
+The current capacity of this method depends on the Schottky diodes used in the ORing configuration. Similar to diode-based protection, the current ratings can vary from a few milliamps to tens of amps.     
+
+8- **Polyfuse or Resettable Fuse:**    
+
+The current rating of polyfuses varies widely. Small polyfuses may handle currents in the range of milliamps, while larger ones can handle tens or hundreds of amps.   
+
+9- **Smart Polarity Protection ICs:**     
+
+Integrated circuits designed for reverse polarity protection often have specific current ratings. These ICs can be suitable for a wide range of applications, from low-power electronics to higher power systems, depending on the selected IC.    
+
+When designing a reverse polarity protection circuit, it's essential to carefully choose components with current ratings that meet or exceed the requirements of the specific application. Always refer to the datasheets of the selected components to ensure they can handle the expected currents in the circuit.   
