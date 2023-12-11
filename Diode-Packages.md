@@ -33,32 +33,32 @@ Temperature-Compensated Voltage Reference Diodes; 1N935, 1N936, 1N937, 1N938, 1N
 Temperature-Compensated Voltage Reference Diodes; 1N4565A-1 through 1N4584A-1   
 Voltage-Variable Capacitor Diode; 1N5139A through 1N5148A, 1N5461B through 1N5476B, and 1N5461C through 1N5476C   
 
-DO-35   
+DO-35     
 
-Also known as DO-204-AH or SOD27 is a semiconductor package used to encapsulate signal diodes (i.e., diodes meant to handle small amounts of current and voltage). It is often used to package small signal, low power diodes such as 1N4148 (a 100 V, 300 mA silicon diode.)The DO-35 package is a 2-terminal Axial Leaded Through-Hole device.      
+Also known as DO-204-AH or SOD27 is a semiconductor package used to encapsulate signal diodes (i.e., diodes meant to handle small amounts of current and voltage). It is often used to package small signal, low power diodes such as 1N4148 (a 100 V, 300 mA silicon diode.)The DO-35 package is a 2-terminal Axial Leaded Through-Hole device.         
 
-DO-35 Diode Packages;
+DO-35 Diode Packages;   
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/eb25bb9d-371e-44a8-b7ba-88188e2db616)
 
-Low-Noise Voltage Regulator Diodes; 1N4099-1 through 1N4135-1, 1N4614-1 through 1N4627-1, 1N5518B-1, 1N5518C-1, 1N5518D-1 to 1N5546B-1, 1N5546C-1 and 1N5546D-1
-Ultra-Fast-Recovery Power Rectifier Diode; 1N6073 through 1N6081
-Voltage Regulator Diode; 1N6309 through 1N6355, 1N962 through 1N992
-Voltage Regulator Diode, 500mW; 1N4370A-1 to 1N4372A-1, 1N746A-1 to 1N759A-1,
-Zener Diodes; 1N5221B to 1N5267B
-Schottky Barrier Hermetic Diode, 1N6677-1
-500mW Diodes; 1N4614, 1N4615, 1N4616, 1N4617, 1N4618, 1N4618, 1N4619, 1N4620, 1N4621, 1N4622, 1N4623, 1N4624, 1N4625, 1N4626, 1N4627, 1N4678
+Low-Noise Voltage Regulator Diodes; 1N4099-1 through 1N4135-1, 1N4614-1 through 1N4627-1, 1N5518B-1, 1N5518C-1, 1N5518D-1 to 1N5546B-1, 1N5546C-1 and 1N5546D-1    
+Ultra-Fast-Recovery Power Rectifier Diode; 1N6073 through 1N6081    
+Voltage Regulator Diode; 1N6309 through 1N6355, 1N962 through 1N992    
+Voltage Regulator Diode, 500mW; 1N4370A-1 to 1N4372A-1, 1N746A-1 to 1N759A-1,   
+Zener Diodes; 1N5221B to 1N5267B   
+Schottky Barrier Hermetic Diode, 1N6677-1   
+500mW Diodes; 1N4614, 1N4615, 1N4616, 1N4617, 1N4618, 1N4618, 1N4619, 1N4620, 1N4621, 1N4622, 1N4623, 1N4624, 1N4625, 1N4626, 1N4627, 1N4678   
 
 # Surface Mount Styles
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/09de478a-a230-4c48-a727-7fea7db0c084)
 
-SMD components are used in the majority of finished products that are ready for manufacturing. These are less expensive than through-hole and have a smaller form factor. Some of the most common diode SMD packages include SOD-323, SOD-523, SOD-123, SOD-80C, and DO-213. Most power circuit designers continue to use through-hole types because they have a higher current capacity and less EMI troubles, but SMD is often used in digital circuits. Surface mount diodes are either lead-less-Melf or 2-terminal SOD designs.
+SMD components are used in the majority of finished products that are ready for manufacturing. These are less expensive than through-hole and have a smaller form factor. Some of the most common diode SMD packages include SOD-323, SOD-523, SOD-123, SOD-80C, and DO-213. Most power circuit designers continue to use through-hole types because they have a higher current capacity and less EMI troubles, but SMD is often used in digital circuits. Surface mount diodes are either lead-less-Melf or 2-terminal SOD designs.   
 
-DO-213
+DO-213   
 
-The DO-213 package is a Surface Mount Device [SMD]. This package style is also called a MELF package; 
-Metal electrode leadless face (MELF) is a type of leadless cylindrical electronic surface mount device that is metallized at its ends. MELF devices are usually diodes and resistors.
+The DO-213 package is a Surface Mount Device [SMD]. This package style is also called a MELF package;    
+Metal electrode leadless face (MELF) is a type of leadless cylindrical electronic surface mount device that is metallized at its ends. MELF devices are usually diodes and resistors.   
 
 <html>
 <body>
@@ -73,34 +73,33 @@ SOD-80 | DO-213AA | L: 3.6 mm, ⌀: 1.4 mm 0.25 W | 200 V
 </body>
 </html>
 
-Diodes in a DO-213 package
+Diodes in a DO-213 package   
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/1be389d4-b04e-45a5-8aa6-c50d131033b9)
+ 
+DO-213AB package [DO213];     
+Schottky Barrier Hermetic Diode 1N5819UR-1, and 1N6761UR-1   
 
-DO-213AB package [DO213];
-Schottky Barrier Hermetic Diode 1N5819UR-1, and 1N6761UR-1
+DO-213AA package;   
+Schottky Barrier Hermetic Diode, 1N6677UR-1.   
+Low leakage Silicon Diode, 1N3595UR-1.   
+Switching Silicon Diode, 1N4454UR-1.   
 
-DO-213AA package;
-Schottky Barrier Hermetic Diode, 1N6677UR-1.
-Low leakage Silicon Diode, 1N3595UR-1.
-Switching Silicon Diode, 1N4454UR-1.
+DO-214    
+DO-214 is a standard that specifies a group of semiconductor packages for surface-mounted diodes.   
 
-DO-214
-DO-214 is a standard that specifies a group of semiconductor packages for surface-mounted diodes.
-
-The standard includes multiple package variants:
+The standard includes multiple package variants:    
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/627cc94b-3306-4370-b17d-028ca261b2fc)
 
 
-DO-214AA, also known as SMB, is the middle size.
-DO-214AB, also known as SMC, is the largest size.
-DO-214AC, also known as SMA, is the smallest size.
+DO-214AA, also known as SMB, is the middle size.    
+DO-214AB, also known as SMC, is the largest size.   
+DO-214AC, also known as SMA, is the smallest size.   
 
- [Small Outline Diode (SOD)](https://www.hnhcart.com/pages/search-results-page)
+Small Outline Diode (SOD)
 
-Small Outline Diode (SOD) is a designation for a group of semiconductor packages for surface mounted diodes. The standard includes multiple variants such as SOD-123, SOD-323, SOD-523 and SOD-923.SOD-123 is the largest, SOD-923 is the smallest.
-
-SOD-123 Switching Diode, 1N4148UE2
+Small Outline Diode (SOD) is a designation for a group of semiconductor packages for surface mounted diodes. The standard includes multiple variants such as SOD-123, SOD-323, SOD-523 and SOD-923.SOD-123 is the largest, SOD-923 is the smallest.     
+SOD-123 Switching Diode, 1N4148UE2       
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/6c781d56-568c-4249-8f93-5fafbd230da8)
