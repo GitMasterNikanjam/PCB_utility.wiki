@@ -1,3 +1,7 @@
+
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/da4f8159-d97f-46cd-96c3-06df1257c63d" alt="Your Image" width="300" height="200">
+
+
 The AMS1117 is a series of low-dropout voltage regulators (LDO) manufactured by Advanced Monolithic Systems (AMS). These regulators are designed to provide a stable output voltage with low power dissipation, making them suitable for a variety of applications where a regulated power supply is required. The AMS1117 regulators are commonly used in electronic circuits to provide a constant voltage for components such as microcontrollers, sensors, and other integrated circuits.   
 
 Here are some key features and characteristics of the AMS1117 voltage regulator:    
@@ -14,6 +18,15 @@ Here are some key features and characteristics of the AMS1117 voltage regulator:
 
 6- **Wide Operating Temperature Range:** The AMS1117 regulators typically have a wide operating temperature range, allowing them to be used in various environmental conditions.   
 
-7- **TO-220 and SOT-223 Packages:** The regulators are available in different package types, with the TO-220 and SOT-223 being common options. The choice of package depends on factors such as space constraints and thermal considerations.    
+7- **TO-220 and SOT-223 Packages:** The regulators are available in different package types, with the TO-220 and SOT-223 being common options. The choice of package depends on factors such as space constraints and thermal considerations. SOT-223, SO-8 Package and TO-252   
 
-These characteristics make the AMS1117 a popular choice for voltage regulation in electronic circuits where a stable and low-noise power supply is essential. It is important to consult the datasheet for the specific AMS1117 variant being used to ensure proper application and performance.     
+These characteristics make the AMS1117 a popular choice for voltage regulation in electronic circuits where a stable and low-noise power supply is essential. It is important to consult the datasheet for the specific AMS1117 variant being used to ensure proper application and performance.  
+
+--------------------------
+
+Depending on the output voltage and package, this linear voltage regulator is categorized into many types.   
+
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/7cd5152b-4408-4518-88bd-36adfd8be492" alt="Your Image" width="600" height="400">
+   
+
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/a19e10cb-06bd-4be9-96b1-8ae307c8212e" alt="Your Image" width="600" height="400">
