@@ -1,3 +1,6 @@
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/9f07cc66-dd1b-4507-a6f8-7c931423d4d3)
+
 As of my last knowledge update in January 2022, the TPS5432 is a step-down (buck) DC-DC voltage regulator manufactured by Texas Instruments. However, I don't have specific details about this particular component beyond that.   
 
 Here are some general characteristics and features you might expect from a typical buck regulator like the TPS5432:    
