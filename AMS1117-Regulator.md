@@ -26,7 +26,10 @@ These characteristics make the AMS1117 a popular choice for voltage regulation i
 
 Depending on the output voltage and package, this linear voltage regulator is categorized into many types.   
 
-<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/7cd5152b-4408-4518-88bd-36adfd8be492" alt="Your Image" width="600" height="400">
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/7cd5152b-4408-4518-88bd-36adfd8be492" alt="Your Image" width="600" height="400">    
    
 
-<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/a19e10cb-06bd-4be9-96b1-8ae307c8212e" alt="Your Image" width="600" height="400">
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/a19e10cb-06bd-4be9-96b1-8ae307c8212e" alt="Your Image" width="600" height="400">   
+
+
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/860b5a3e-1a14-454e-bc51-caa97f01d24f" alt="Your Image" width="700" height="400">   
