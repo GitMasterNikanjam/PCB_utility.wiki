@@ -103,3 +103,10 @@ Small Outline Diode (SOD) is a designation for a group of semiconductor packages
 SOD-123 Switching Diode, 1N4148UE2       
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/6c781d56-568c-4249-8f93-5fafbd230da8)
+
+-------------------------------------
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/d244f8b4-5fa6-4911-975d-abcb6565a164)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/2ff50d62-d0a5-45b6-98c4-0ef7e494eecc)
+
