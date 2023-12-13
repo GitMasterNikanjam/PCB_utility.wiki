@@ -1,3 +1,5 @@
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/25e22ede-5769-41ae-867b-6eca90b9e17a" alt="Your Image" width="300" height="300">
+
 The LT1763 is a low dropout voltage linear regulator manufactured by Linear Technology, which is now a part of Analog Devices. Linear regulators are electronic devices that regulate the output voltage to a constant value, despite changes in input voltage or load conditions. The "low dropout" characteristic means that the regulator can maintain its specified output voltage even when the input voltage is only slightly higher than the output voltage.
 
 Here are some key features and specifications of the LT1763 regulator:
@@ -34,3 +36,7 @@ The LT1763 is available in different package options, such as TO-220, TO-263, an
 
 Common applications for the LT1763 include powering sensitive electronic components in devices such as battery-powered systems, portable instruments, and other applications where a stable and regulated power supply is necessary.
 It's important to refer to the datasheet for the specific version of the LT1763 you are using, as specifications may vary between different variants. The datasheet will provide detailed information on electrical characteristics, application circuits, and other relevant details for proper usage of the regulator in your specific application.
+
+# TYPICAL APPLICATION
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/f17924be-d762-4099-b575-9cd12ed21acf)
