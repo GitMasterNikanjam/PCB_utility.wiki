@@ -36,6 +36,15 @@ The following image shows the package sizes for Panasonic’s electrolytic SMD c
 
 The following image shows the recommend land pattern for each of the sizes mentioned above.   
 
+Recommended land Pattern dimensions
+
+The circuit board land/pad pattern size for chip capacitors is specifi ed in the following table.
+The land pitch infl uences installation strength and consider it.  
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/5fc3bc06-445f-487c-80c9-e98bb7682595)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/33a0ea0b-e10c-4901-8f39-f658009bc182)
+
 # SMD Tantalum Capacitor Packages  
 
 ## Overview
