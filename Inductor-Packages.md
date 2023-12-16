@@ -1,0 +1,1 @@
+Unfortunately for the PCB designer, almost all SMD inductor packages are non-standard and unique to the manufacturer and series.
