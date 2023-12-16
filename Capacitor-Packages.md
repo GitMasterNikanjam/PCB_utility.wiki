@@ -45,6 +45,8 @@ The land pitch infl uences installation strength and consider it.
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/33a0ea0b-e10c-4901-8f39-f658009bc182)
 
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/0753560c-7e80-411c-9d2d-069eadf13fd8)
+
 # SMD Tantalum Capacitor Packages  
 
 ## Overview
@@ -57,3 +59,5 @@ Most SMD tantalum capacitors follow a standard set of sizes given in the followi
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/e694e8a7-acfd-42ab-b07c-8d394014f03d)
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/a2fb5e52-eea2-4a35-8f61-073166925fb8)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/f7ec87b0-7092-4a10-bc8b-a8898d246080)
