@@ -70,3 +70,52 @@ Green brightness @ ~20mA: 9000 mcd
 Viewing Angle: 120-140 degree   
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/e653629f-aff5-4f39-8293-c6cbd1bc3f91)
+
+# WS2812B Intelligent control LED 
+
+## Features and Benefits
+- Intelligent reverse connect protection, the power supply reverse connection does not damage the IC.   
+- The control circuit and the LED share the only power source.   
+- Control circuit and RGB chip are integrated in a package of 5050 components, form a complete control of pixel
+point.    
+- Built-in signal reshaping circuit, after wave reshaping to the next driver, ensure wave-form distortion not
+accumulate.   
+- Built-in electric reset circuit and power lost reset circuit.   
+- Each pixel of the three primary color can achieve 256 brightness display, completed 16777216 color full color
+display, and scan frequency not less than 400Hz/s.   
+- Cascading port transmission signal by single line.   
+- Any two point the distance more than 5m transmission signal without any increase circuit.   
+- When the refresh rate is 30fps, cascade number are not less than1024 points.   
+- Send data at speeds of 800Kbps.    
+- The color of the light were highly consistent, cost-effective..  
+
+## Applications
+- Full-color module, Full color soft lights a lamp strip.   
+- LED decorative lighting, Indoor/outdoor LED video irregular screen.   
+
+## General description
+WS2812B is a intelligent control LED light source that the control circuit and RGB chip are integrated in
+a package of 5050 components. It internal include intelligent digital port data latch and signal reshaping ampli
+fication drive circuit. Also include a precision internal oscillator and a 12V voltage programmable constant curr
+e-nt control part, effectively ensuring the pixel point light color height consistent.    
+The data transfer protocol use single NZR communication mode. After the pixel power-on reset, the DIN
+port receive data from controller, the first pixel collect initial 24bit data then sent to the internal data latch,
+the other data which reshaping by the internal signal reshaping amplification circuit sent to the next cascade
+pixel through the DO port. After transmission for each pixel，the signal to reduce 24bit. pixel adopt auto resha
+-ping transmit technology, making the pixel cascade number is not limited the signal transmission, only depend
+on the speed of signal transmission.     
+ LED with low driving voltage, environmental protection and energy saving, high brightness, scattering angl
+e is large, good consistency, low power, long life and other advantages. The control chip integrated in LED
+above becoming more simple circuit, small volume, convenient installation.     
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/e2137da4-5d11-4b55-ae76-aa2c525ec989)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/9cab18e7-6996-4999-b2d4-c0dcd0f84dc1)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/877d14e3-4aca-4064-bfb1-03222e2859df)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/4d5ba859-3331-4f96-9064-f719257e7116)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/63c1df96-d48f-4f41-ba1a-179336e8573a)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/acb38c12-1ad2-4ee7-ba5c-b23ed0bb6aba)
