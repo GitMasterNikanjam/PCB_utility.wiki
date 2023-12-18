@@ -6,20 +6,11 @@ Model: 0603 (1608 Metric) measures 1.6mm (L) x 0.8mm (W)
 Model: 0805 (2012 Metric) measures 2mm (L) x 1.25mm (W)
 Model: 1206 (3216 Metric) measures 3.2mm (L) x 1.6mm (W)
 
-# SMD 0603 LEDs
-Small LED Indicators
-
-![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/434f3498-54aa-4fc2-8688-7570330d834b)
-
-Power Requirements
+# Power Requirements
 
 Power to the LEDs can be over a wide range, but limit the current to the devices to no more than 0.02A (20mA). More current through the LED will result in a slightly higher-intensity brightness. Our Dropping Resistor Chart below shows the different LED models and power supply voltage options and the necessary dropping resistor to achieve maximum intensity. The LEDs will function well from currents from 2mA to 20mA.
 
-SMD 0603 LED Power and Recommended Resistor Requirements
-
-![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/eeba7f9c-9f1c-4ba0-ad9f-cda79e94d95a)
-
-Hooking Up The LED with Dropping Resistor
+# Hooking Up The LED with Dropping Resistor
 
 All LEDs require current limiting, without a current limiting mechanism, LEDs will usually burn out in under a second. Adding a simple resistor is one of the easiest ways to limit the current.
 
@@ -27,12 +18,19 @@ Our [Online LED Calculator](https://www.make-it.ca/led-dropping-resistor-calcula
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/c55140b6-d92f-4338-aba1-dea4f2afcb34)
 
+# SMD 0603 LEDs
+Small LED Indicators
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/434f3498-54aa-4fc2-8688-7570330d834b)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/eeba7f9c-9f1c-4ba0-ad9f-cda79e94d95a)
+
 SMD 0805 LEDs
 Small LED Indicators
 
-![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/ad06efbd-94f2-448d-8833-706f6d7d40ed)
-
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/182c14f4-5228-48a7-91d2-618b44627d37)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/ad06efbd-94f2-448d-8833-706f6d7d40ed)
 
 SMD 1206 LEDs
 Small LED Indicators
