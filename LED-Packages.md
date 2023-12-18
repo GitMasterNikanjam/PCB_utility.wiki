@@ -38,3 +38,13 @@ Small LED Indicators
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/b1380feb-7a75-4780-9d81-3ccf75bebaeb)
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/314a296f-b7f0-444e-ae6e-32aac1c86725)
+
+# How To Identify LED Terminals
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/755e0f59-5ba1-4947-ae76-d17f4b9367d6)
+
+An LED has a positive (Anode) lead and a negative (Cathode) lead. The schematic symbol of the LED is similar to the diode except for two arrows pointing outwards. The Anode (+) is marked with a triangle, and the Cathode (-) is marked with a line.
+
+The longer lead of an LED is generally the positive (Anode), while the shorter lead is the negative (cathode).
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/1a03898f-3d48-475e-ac98-272d57c7a41b)
