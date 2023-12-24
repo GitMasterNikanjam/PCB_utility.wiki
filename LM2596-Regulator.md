@@ -1,4 +1,4 @@
-![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/46639bea-8148-4806-a8bb-2f7b823bee90)
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/46639bea-8148-4806-a8bb-2f7b823bee90" alt="Alt text" width="400">  
 
 The LM2596 is a popular voltage regulator integrated circuit (IC) that is widely used for voltage regulation in electronic circuits. It is a part of the LM25xx series of regulators produced by various manufacturers. The LM2596 is specifically designed for step-down (buck) voltage regulation.   
 
@@ -127,3 +127,10 @@ Designing with the LM2596 involves careful consideration of component values, la
 The LM2596 is widely available and has been a popular choice for many applications. However, depending on specific requirements, there may be alternative voltage regulators or switching regulators that better suit the needs of a particular project.
 
 Remember, the information provided here is general, and the specific details may vary based on the variant and manufacturer of the LM2596 you are using. Always refer to the datasheet for the exact specifications and guidelines for the particular version of the LM2596 in your application.
+
+-----------------------
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/2ab2dfd3-ab1a-4f85-b654-d773d91f3330)
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/87d87630-1ce1-4021-864b-d0598ef12f71)
+
