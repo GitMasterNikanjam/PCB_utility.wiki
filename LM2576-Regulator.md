@@ -1,6 +1,6 @@
-<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/c592299c-7aa1-48bc-949e-01ae463a16b7" alt="Your Image" width="300" height="300">     
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/9d4a2787-8e8f-4955-a2cb-a221440d56c9" alt="Alt text" width="400">        
 
-<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/23736755-7ece-42cc-9330-db9a62af4723" alt="Your Image" width="300" height="300">
+<img src="https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/23736755-7ece-42cc-9330-db9a62af4723" alt="Alt text" width="300">
 
 The LM2576 is a popular voltage regulator integrated circuit (IC) manufactured by Texas Instruments and other semiconductor companies. It is a step-down (buck) voltage regulator, commonly used to convert a higher input voltage to a lower output voltage. The LM2576 is known for its simplicity, efficiency, and reliability, making it a preferred choice for various electronic applications.  
 
