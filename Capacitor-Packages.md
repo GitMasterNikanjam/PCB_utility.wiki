@@ -47,6 +47,8 @@ The land pitch infl uences installation strength and consider it.
 
 ![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/0753560c-7e80-411c-9d2d-069eadf13fd8)
 
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/3e25de93-db5e-4df2-bde0-b54b3f095807)
+
 # SMD Tantalum Capacitor Packages  
 
 ## Overview
