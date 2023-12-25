@@ -1,5 +1,11 @@
 Welcome to the PCB_utility wiki!
 
+# Package Size
+- [Resistor]
+- [Capacitor]
+- [Diode]
+- [Inductor]
+
 # Regulator
 
 - [AMS1117](https://github.com/GitMasterNikanjam/PCB_utility/wiki/AMS1117-Regulator)
