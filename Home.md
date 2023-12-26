@@ -17,7 +17,7 @@
 - [LM2596](https://github.com/GitMasterNikanjam/PCB_utility/wiki/LM2596-Regulator)
 - [TPS5432](https://github.com/GitMasterNikanjam/PCB_utility/wiki/TPS5432-Regulator)
 
-# PCB Technic Design
+# PCB Design Techniques
 
 - [REVERSE POLARITY PROTECTION](https://github.com/GitMasterNikanjam/PCB_utility/wiki/REVERSE-POLARITY-PROTECTION)
 - [Webench Power Designer](https://github.com/GitMasterNikanjam/PCB_utility/wiki/Webench-Power-Designer)
