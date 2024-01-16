@@ -21,6 +21,7 @@
 
 - [REVERSE POLARITY PROTECTION](https://github.com/GitMasterNikanjam/PCB_utility/wiki/REVERSE-POLARITY-PROTECTION)
 - [Webench Power Designer](https://github.com/GitMasterNikanjam/PCB_utility/wiki/Webench-Power-Designer)
+- [Use of CH340 for different purposes](https://github.com/GitMasterNikanjam/PCB_utility/wiki/Use-of-CH340-for-different-purposes)
 
 # Device And Components
 
