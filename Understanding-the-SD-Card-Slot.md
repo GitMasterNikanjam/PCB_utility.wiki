@@ -59,7 +59,7 @@ To use the card detect functionality you would connect the CD pin to a positive 
 
 This pin is also connected to the Common pin when a card is inserted and disconnected from the Common pin when there is no card inserted. This is an alternative way of using the pin.   
 
-## Write Protect (WP)   
+**Write Protect (WP)**   
 This pin is used to detect whether an inserted card has got Write Protect enabled. As with the CD pin, this is connected to ground when a card is inserted Write Protect on and you would need to have it pulled-up in order to use it.   
 
 As with the CD pin, this pin is connected to the Common pin when Write Protect is inserted and otherwise disconnected from the Common pin.   
@@ -72,4 +72,9 @@ Both the CD and WP pins above are connected to this pin, in addition to ground, 
 
 SDCARD Part number: SD01A-01210
 
-![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/bc762219-144f-4d2e-8671-7e747606ce69)
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/bc762219-144f-4d2e-8671-7e747606ce69)t
+
+# Schematic Design
+
+![image](https://github.com/GitMasterNikanjam/PCB_utility/assets/19185155/c1ca2e48-7b1c-47ff-adf6-7ba17077ed4a)
+
